@@ -116,6 +116,19 @@ p { text-align: left; }
   .navbar .nav li { display: block; width: 100%; }
 }
 </style>
+<style>
+.profile-links { margin: 12px 0 8px; }
+.profile-links .profile-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin: 8px 0; }
+.profile-links .profile-label { flex: 0 0 105px; font-size: 14px; font-weight: 600; color: #555; }
+.profile-links ul { display: flex; flex: 1 1 260px; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; list-style: none; }
+.profile-links li { margin: 0; padding: 0; }
+.profile-links a { display: inline-block; white-space: nowrap; }
+.profile-links a:focus-visible { outline: 2px solid #17618c; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .profile-links .profile-label { flex-basis: 100%; }
+  .profile-links ul { flex-basis: 100%; }
+}
+</style>
 </head>
 	<body>
 		<div class="container">
@@ -160,18 +173,27 @@ p { text-align: left; }
 						<br> 
 						B.Tech. (Hons.) (IT), <a href="http://www.iiita.ac.in/">IIIT-A</a> , 2012.  
 <br>
-						<a href="MalaySingh.pdf"><strong>CV</strong></a>
-						<br>						
-<a href="https://www.researchgate.net/profile/Malay_Singh2">ResearchGate</a>, 
-<a href="http://www.linkedin.com/in/malay-singh-525b5013/">LinkedIn</a>,
-<a href="https://github.com/malaysinghnus">GitHub</a>, 
-<a href="https://scholar.google.com.sg/citations?user=go8C5pgAAAAJ&amp;hl=en">Google Scholar</a>, 
-<a href="https://www.semanticscholar.org/author/Malay-Singh/145837108">Semantic Scholar</a>,
-<a href="https://arxiv.org/a/singh_m_7.html">arXiv</a>,
-<a href="https://sg.jobstreet.com/profiles/malay-singh-b2w3nxjptk">JobStreet</a>
-<br>
-<a href="https://orcid.org/0000-0002-2219-8287" target="orcid.widget" rel="noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin-right:.5em;" alt="ORCID iD icon">orcid.org/0000-0002-2219-8287</a>
-<br>
+						<nav class="profile-links" aria-label="Professional and research profiles">
+  <div class="profile-row">
+    <span class="profile-label">Professional</span>
+    <ul>
+      <li><a href="MalaySingh.pdf">CV</a></li>
+      <li><a href="https://www.linkedin.com/in/malay-singh-525b5013/">LinkedIn</a></li>
+      <li><a href="https://github.com/malaysinghnus">GitHub</a></li>
+      <li><a href="https://sg.jobstreet.com/profiles/malay-singh-b2w3nxjptk">JobStreet</a></li>
+    </ul>
+  </div>
+  <div class="profile-row">
+    <span class="profile-label">Research</span>
+    <ul>
+      <li><a href="https://scholar.google.com.sg/citations?user=go8C5pgAAAAJ&amp;hl=en">Google Scholar</a></li>
+      <li><a href="https://www.semanticscholar.org/author/Malay-Singh/145837108">Semantic Scholar</a></li>
+      <li><a href="https://arxiv.org/a/singh_m_7.html">arXiv</a></li>
+      <li><a href="https://orcid.org/0000-0002-2219-8287" aria-label="ORCID: 0000-0002-2219-8287">ORCID</a></li>
+      <li><a href="https://www.researchgate.net/profile/Malay_Singh2">ResearchGate</a></li>
+    </ul>
+  </div>
+</nav>
 <hr>
 								<p>
 								Hello, I am currently working at the Computer Vision and Pattern Discovery (<a href="https://www.a-star.edu.sg/bii/research/ciid/cvpd">CVPD</a>) group of
